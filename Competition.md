@@ -4,7 +4,7 @@ There are quite a lot of software packages available to manage passwords. In thi
 * [Dashlane](Dashlane)
 * [Keepass & Keeweb](Keepass)
 * [LastPass](LastPass)
-* [PHP Password Manager](PHP Password Manager)
+* [PHP Password Manager](PHP-Password-Manager)
 * [RatticDB](RatticDB)
 * [SimpleSafe](SimpleSafe)
 * [TeamPass](TeamPass)
