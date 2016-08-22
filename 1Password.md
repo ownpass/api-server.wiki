@@ -4,9 +4,13 @@
 
 ## Information
 Name: 1Password
+
 Website: https://1password.com 
+
 Open source: No
+
 API: No
+
 Company: [AgileBits](https://agilebits.com)
 
 ## Pros & Cons
