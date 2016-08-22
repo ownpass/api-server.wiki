@@ -4,7 +4,6 @@
 * Chrome Extension: Support for OwnPass from the Chrome webbrowser.
 * Firefox Extension: Support for OwnPass from the Firefox webbrowser.
 * Internet Explorer Extension: Support for OwnPass from the Internet Explorer webbrowser.
-* Chrome Extension: Support for OwnPass from the Chrome webbrowser.
 * iOS: An iOS app so that OwnPass can be used on iPhones and iPad's.
 * Android: Support for Android devices.
 * Windows Phone: Support for Windows Phone devices.
