@@ -20,4 +20,4 @@ Company: [AgileBits](https://agilebits.com)
 * Con: $3.99 per month per user
 
 ## Conclusion
-1Password is a very nice application. It contains almost all features that Own Pass also supports except for the USP of Own Pass.
+1Password is a very nice application. It contains almost all features that Own Pass also supports except for the [USP](Unique-Selling-Points) of Own Pass.
