@@ -7,6 +7,7 @@
 * iOS: An iOS app so that OwnPass can be used on iPhones and iPad's.
 * Android: Support for Android devices.
 * Windows Phone: Support for Windows Phone devices.
+* CLI: A client that can be used from the command line.
 
 ### Core Features
 * Support to save and use identities and credentials.
@@ -37,5 +38,6 @@
 * Alerts when websites where you have passwords saved are hacked.
 * LDAP authentication
 * SCIM (System for Cross-domain Identity Management)
-* Library to include OwnPass in native iOS apps (like https://github.com/AgileBits/onepassword-app-extension)
-* Library to include OwnPass in native Android apps.
+* Library to include OwnPass in external native iOS apps (like https://github.com/AgileBits/onepassword-app-extension)
+* Library to include OwnPass in external native Android apps.
+* Stats about clients (user agent, ip addresses)
