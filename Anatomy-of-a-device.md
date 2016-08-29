@@ -1,0 +1,3 @@
+A device is the representation of a client that interacts with the OwnPass API. Examples of devices are an extension within a browser, a mobile app, etc. 
+
+Before a device can be used it should be approved by the user that owns the device. This approval is needed so there is an extra layer of security. By approving devices a user can disable devices in cases of theft or loss and it prevents an account from being used remotely by a hacker when credentials are stolen.
