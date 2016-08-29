@@ -1,6 +1,7 @@
 This page contains a list with features that are already implemented or that are on the wishlist to be implemented.
 
 ### Devices
+* Control panel on the server: Each user can log in on the control panel where they can manage their account and data.
 * Chrome Extension: Support for OwnPass from the Chrome webbrowser.
 * Firefox Extension: Support for OwnPass from the Firefox webbrowser.
 * Internet Explorer Extension: Support for OwnPass from the Internet Explorer webbrowser.
