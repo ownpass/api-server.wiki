@@ -1,5 +1,3 @@
-## Features
-
 This page contains a list with features that are already implemented or that are on the wishlist to be implemented.
 
 ### Devices
