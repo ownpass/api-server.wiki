@@ -1,4 +1,4 @@
-## Own Pass
+## OwnPass
 We have no plans to turn this project into a business.
 
 ## Costs
