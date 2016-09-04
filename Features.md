@@ -13,7 +13,7 @@ This page contains a list with features that are already implemented or that are
 ### Core Features
 * [Support to save and use identities and credentials. (v1.0.0)](https://github.com/ownpass/ownpass/issues/3)
 * [Support to securely save notes. (v1.1.0)](https://github.com/ownpass/ownpass/issues/4)
-* [Organizing credentials in folders (v1.1.0)[(https://github.com/ownpass/ownpass/issues/5)
+* [Organizing credentials in folders (v1.1.0)](https://github.com/ownpass/ownpass/issues/5)
 * [Sharing of credentials (v1.2.0)](https://github.com/ownpass/ownpass/issues/6)
 * [Sharing of notes (v1.2.0)](https://github.com/ownpass/ownpass/issues/7)
 * [Favorite notes (v1.2.0)](https://github.com/ownpass/ownpass/issues/8)
@@ -33,12 +33,12 @@ This page contains a list with features that are already implemented or that are
 
 ### Additional
 * Export to Dropbox (v1.x)
-* Two-Factor authentication (v1.x)
+* [Two-Factor authentication (v1.1.0)](https://github.com/ownpass/ownpass/issues/11)
 * Automatic password changing (v1.x)
 * Alerts when passwords should be changed (for example, when passwords are oldler than x) (v1.x)
 * Alerts when websites where you have passwords saved are hacked. (v1.x)
-* LDAP authentication (v1.x)
-* SCIM (System for Cross-domain Identity Management) (v1.x)
+* [LDAP authentication (v1.3.0)](https://github.com/ownpass/ownpass/issues/12)
+* [SCIM (System for Cross-domain Identity Management) (v1.4.0)](https://github.com/ownpass/ownpass/issues/13)
 * Library to include OwnPass in external native iOS apps (like https://github.com/AgileBits/onepassword-app-extension) (v1.x)
 * Library to include OwnPass in external native Android apps. (v1.x)
-* Stats about clients (user agent, ip addresses) (v1.x)
+* [Stats about clients (user agent, ip addresses) (v1.4.0)](https://github.com/ownpass/ownpass/issues/14)
